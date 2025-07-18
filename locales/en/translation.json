@@ -1,0 +1,153 @@
+{
+    "header": {
+        "products": {
+          "title": "Products",
+          "full": "Full",
+          "compact": "Compact"
+        },
+        "about": {
+          "title": "About us",
+          "history": "Promotional",
+          "team": "SIGLO"
+        },
+        "support": "Support",
+        "buy": "Buy"
+      },
+      "carousel": {
+        "slide1": {
+          "title1": "THE PERFECT LOCK",
+          "title2": "FOR CASH IN TRANSIT",
+          "text": "Our lock offers maximum protection in every operation.",
+          "button": "Explore"
+        },
+        "slide2": {
+          "title1": "NO MORE BATTERY",
+          "title2": "CHANGES",
+          "text": "Eliminate frequent maintenance with direct power",
+          "button": "Contact us"
+        },
+        "slide3": {
+          "title1": "REDUCE LOGISTICS",
+          "title2": "COSTS",
+          "text": "Optimize your resources with a solution that eliminates physical keys",
+          "button": "Discover"
+        }
+      },
+  "concept": {
+    "title": "CONCEPT",
+    "text": "The SIGLO electronic lock is a high-security locking device that incorporates a RANDOM code system in its unlocking process, designed to safeguard high-value equipment."
+  },
+  "modalities": {
+    "title": "MODALITIES",
+    "full": {
+      "title": "Full",
+      "item1": "Panel + Lock",
+      "item2": "+ Battery Box",
+      "item3": "Power supply -120v"
+    },
+    "compact": {
+        "title": "Compact",
+        "item1": "Mobile Panel",
+        "item2": "+ “n” Locks"
+      }},
+    
+        "advantages": {
+          "title": "ADVANTAGES",
+          "description": "The SIGLO lock was designed with the highest security standards in mind, both for valuables transport and for banking and commercial environments.",
+          "logistics": {
+            "title": "LOGISTICS",
+            "item1": "Eliminates any physical key",
+            "item2": "Random and emergency key system",
+            "item3": "Status display",
+            "item4": "Does not lose synchronization",
+            "item5": "No lockout from incorrect operation",
+            "item6": "Easily located in the system",
+            "item7": "Multiple keypad options",
+            "item8": "Operates with batteries or direct power"
+          },
+          "security": {
+            "title": "SECURITY",
+            "item1": "Personal opening PIN",
+            "item2": "Non-intelligent keypad",
+            "item3": "Physical lock control",
+            "item4": "Smart duress code",
+            "item5": "Cannot be linked to two systems",
+            "item6": "No reset possibility",
+            "item7": "Fully configurable security"
+          }
+        },
+        "applications": {
+            "title": "APPLICATIONS",
+            "safeBoxes": "SAFE BOXES",
+            "atms": "ATM'S",
+            "vaults": "VAULTS",
+            "armoredTrucks": "ARMORED TRUCKS"
+          },
+          "features": {
+            "title": "FEATURES",
+            "characteristic": "FEATURE",
+            "siglo": "SIGLO",
+            "noKeys": "NO PHYSICAL KEYS",
+            "randomSystem": "RANDOMIZED SYSTEM",
+            "jointKeys": "JOINT CODES (EMERGENCY 2)",
+            "screen": "DIGITAL SCREEN FOR OPERATIONS",
+            "syncLoss": "LOSS OF SYNCHRONIZATION",
+            "operationBlock": "LOCKOUT ON OPERATION ERROR",
+            "directPower": "OPERATES WITH DIRECT POWER",
+            "batteryPower": "OPERATES WITH BATTERIES",
+            "personalNIP": "PERSONAL ACCESS PIN",
+            "dumbKeyboard": "UNINTELLIGENT KEYBOARD",
+            "sensors": "LOCK SENSORS (OPEN / CLOSED)",
+            "openLog": "OPENING LOG",
+            "configurableSecurity": "CONFIGURABLE SECURITY",
+            "virtualPanel": "VIRTUAL PANEL",
+            "uniqueSystem": "LINKED TO SINGLE SYSTEM",
+            "softwareConnection": "DIRECT CONNECTION TO SOFTWARE",
+            "yes": "YES",
+            "no": "NO"
+          },
+          "commitment": {
+            "title": "OUR COMMITMENT",
+            "card1": {
+              "title": "High-Quality Materials",
+              "text": "Our locks are made with high-resistance materials that ensure durability and protection against extreme conditions."
+            },
+            "card2": {
+              "title": "Maximum Security",
+              "text": "We offer advanced security by eliminating physical keys and replacing them with an IVR key exchange. This method streamlines the logistics of opening and closing vaults and safes."
+            },
+            "card3": {
+              "title": "Detailed Logging",
+              "text": "Our system uses one-time-use keys, ensuring that each opening and closing is unique. This enhances protection and makes unauthorized duplication or access more difficult."
+            }
+          },
+  "footer": {
+    "contact": {
+      "title": "Contact",
+      "phone": "Phone: +52 56 3468 9506",
+      "address": "Physical address"
+    },
+    "support": {
+      "title": "Guides",
+      "guide1": "Quick guide: emergency codes",
+      "guide2": "Quick guide: random codes",
+      "guide3": "Guide: operators and locks",
+      "manual": "Lock opening manual"
+    },
+    "follow": {
+      "title": "Support"
+    },
+    "links": {
+      "title": "Quick Links",
+      "app": "Try our application",
+      "certifications": "Certifications"
+    },
+    "copyright":
+      "Copyright © 2025 SIGLO | <a href='https://www.siglomx.com' style='color: white;'>www.siglomx.com</a> | <a href='paginas/avisodeprivacidad.html' style='color: white; text-decoration: underline;'>Privacy Policy</a> | All rights reserved."
+  },
+  "cookies": {
+    "message": "We use cookies to remember your language. Do you accept?",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

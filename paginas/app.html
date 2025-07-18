@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Descarga nuestra App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #fff1e9 0%, #e65100 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .container {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        max-width: 500px;
+        width: 100%;
+      }
+
+      .logo {
+        width: 120px;
+        margin-bottom: 25px;
+      }
+
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-size: 28px;
+      }
+
+      p {
+        color: #7f8c8d;
+        margin-bottom: 30px;
+        line-height: 1.6;
+      }
+
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .store-btn {
+        padding: 15px 30px;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        text-decoration: none;
+      }
+
+      .store-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .android {
+        background: #d9d6d5;
+        color: #0f3b2a;
+      }
+
+      .ios {
+        background: #e65100;
+        color: white;
+      }
+
+      .store-icon {
+        font-size: 20px;
+      }
+
+      .loader {
+        margin-top: 20px;
+        color: #7f8c8d;
+        font-size: 14px;
+      }
+
+      @media (max-width: 480px) {
+        .container {
+          padding: 25px;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="..\img\SIGLO.png" alt="App Logo" class="logo" />
+      <h1>¡Bienvenido a nuestra App!</h1>
+      <p>
+        Serás redirigido automáticamente a la tienda correspondiente según tu
+        dispositivo. Si la redirección no funciona, usa los botones manuales:
+      </p>
+
+      <div class="buttons">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.techmagui.sigloapp"
+          class="store-btn android"
+        >
+          <i class="fab fa-android store-icon"></i>
+          Descargar en Android
+        </a>
+
+        <a
+          href="https://apps.apple.com/mx/app/siglo-app/id6738792644?l=en-GB"
+          class="store-btn ios"
+        >
+          <i class="fab fa-apple store-icon"></i>
+          Descargar en iOS
+        </a>
+      </div>
+
+      <p class="loader">Redireccionando en 5 segundos...</p>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const userAgent =
+          navigator.userAgent || navigator.vendor || window.opera;
+
+        // Detectar Android
+        if (/android/i.test(userAgent)) {
+          window.location.href =
+            "https://play.google.com/store/apps/details?id=com.techmagui.sigloapp";
+        }
+
+        // Detectar iOS
+        if (/iPad|iPhone|iPod/i.test(userAgent) && !window.MSStream) {
+          window.location.href =
+            "https://apps.apple.com/mx/app/siglo-app/id6738792644?l=en-GB";
+        }
+
+        // Si no redirecciona automáticamente, mostrar mensaje
+        setTimeout(() => {
+          document.querySelector(".loader").textContent =
+            "Si no fuiste redirigido, usa los botones de arriba.";
+        }, 5000);
+      });
+
+      // Funciones para los botones manuales
+      function redirectAndroid() {
+        window.location.href =
+          "https://play.google.com/store/apps/details?id=com.techmagui.sigloapp";
+      }
+
+      function redirectiOS() {
+        window.location.href =
+          "https://apps.apple.com/mx/app/siglo-app/id6738792644?l=en-GB";
+      }
+    </script>
+  </body>
+</html>

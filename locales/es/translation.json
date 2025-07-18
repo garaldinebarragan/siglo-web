@@ -1,0 +1,158 @@
+{
+    "header": {
+      "products": {
+        "title": "Productos",
+        "full": "Full",
+        "compact": "Compacta",
+        "new": "Nuevos lanzamientos",
+        "offers": "Ofertas"
+      },
+      "about": {
+        "title": "Conócenos",
+        "history": "Promocional",
+        "team": "SIGLO",
+        "certifications": "Certificaciones",
+        "sustainability": "Sustentabilidad"
+      },
+      "support": "Soporte",
+      "buy": "Comprar"
+    },
+    "carousel": {
+      "slide1": {
+        "title1": "LA CERRADURA PERFECTA",
+        "title2": "PARA EL TRASLADO DE VALORES",
+        "text": "Nuestra cerradura ofrece máxima protección en cada operación.",
+        "button": "Explorar"
+      },
+      "slide2": {
+        "title1": "NO MÁS CAMBIOS DE",
+        "title2": "BATERÍAS",
+        "text": "Elimina el mantenimiento frecuente, ya que utiliza energía directa.",
+        "button": "Contáctanos"
+      },
+      "slide3": {
+        "title1": "REDUCE LOS COSTOS",
+        "title2": "DE LOGÍSTICA",
+        "text": "Optimiza tus recursos con una solución que elimina el uso de llaves físicas.",
+        "button": "Descubrir"
+      }
+    },
+    "concept": {
+      "title": "CONCEPTO",
+      "text": "La cerradura electrónica SIGLO es un dispositivo de cierre de alta seguridad que incorpora en su proceso de apertura un sistema de clave RANDÓMICO, diseñado para resguardar equipos de alto valor."
+    },
+    "modalities": {
+      "title": "MODALIDADES",
+      "full": {
+        "title": "Full",
+        "item1": "Panel + Tranca",
+        "item2": "+ Caja de baterías",
+        "item3": "Fuente de poder -120 V"
+      },
+      "compact": {
+        "title": "Compacta",
+        "item1": "Panel móvil",
+        "item2": "+ “n” Trancas"
+      }
+    },
+    "advantages": {
+      "title": "VENTAJAS",
+      "description": "La cerradura SIGLO fue diseñada pensando en los más altos estándares de seguridad, tanto para el traslado de valores como para el ámbito bancario y comercial.",
+      "logistics": {
+        "title": "LOGÍSTICA",
+        "item1": "Eliminación de cualquier llave física",
+        "item2": "Sistema de claves randómico y de emergencia",
+        "item3": "Pantalla de estatus",
+        "item4": "No pierde sincronización",
+        "item5": "Sin bloqueo por error al operar la cerradura",
+        "item6": "Fácil de localizar en el sistema",
+        "item7": "Múltiples opciones de teclado",
+        "item8": "Opera con baterías o energía directa"
+      },
+      "security": {
+        "title": "SEGURIDAD",
+        "item1": "NIP personal de apertura",
+        "item2": "Teclado sin inteligencia",
+        "item3": "Control de cierre físico",
+        "item4": "Clave de amago inteligente",
+        "item5": "No se puede vincular en dos sistemas",
+        "item6": "Sin posibilidad de reseteo",
+        "item7": "Seguridad totalmente configurable"
+      }
+    },
+    "applications": {
+      "title": "APLICACIONES",
+      "safeBoxes": "CAJAS FUERTES",
+      "atms": "CAJEROS AUTOMÁTICOS",
+      "vaults": "BÓVEDAS",
+      "armoredTrucks": "CAMIONES BLINDADOS"
+    },
+    "features": {
+      "title": "CARACTERÍSTICAS",
+      "characteristic": "CARACTERÍSTICA",
+      "siglo": "SIGLO",
+      "noKeys": "SIN LLAVES FÍSICAS",
+      "randomSystem": "SISTEMA RANDÓMICO",
+      "jointKeys": "CLAVES MANCOMUNADAS (EMERGENCIA 2)",
+      "screen": "PANTALLA DIGITAL PARA OPERACIONES",
+      "syncLoss": "PÉRDIDA DE SINCRONIZACIÓN",
+      "operationBlock": "BLOQUEO POR ERROR EN OPERACIÓN",
+      "directPower": "OPERA CON ENERGÍA DIRECTA",
+      "batteryPower": "OPERA CON BATERÍAS",
+      "personalNIP": "NIP PERSONAL DE APERTURA",
+      "dumbKeyboard": "TECLADO SIN INTELIGENCIA",
+      "sensors": "SENSORES EN CERRADURA (ABIERTA / CERRADA)",
+      "openLog": "REGISTRO DE APERTURAS",
+      "configurableSecurity": "SEGURIDAD CONFIGURABLE",
+      "virtualPanel": "PANEL VIRTUAL",
+      "uniqueSystem": "VINCULACIÓN CON UN SOLO SISTEMA",
+      "softwareConnection": "CONEXIÓN DIRECTA CON SOFTWARE",
+      "yes": "SÍ",
+      "no": "NO"
+    },
+    "commitment": {
+      "title": "NUESTRO COMPROMISO",
+      "card1": {
+        "title": "Materiales de alta calidad",
+        "text": "Nuestras cerraduras están fabricadas con materiales de alta resistencia que aseguran durabilidad y protección frente a condiciones extremas."
+      },
+      "card2": {
+        "title": "Seguridad máxima",
+        "text": "Brindamos seguridad avanzada eliminando el uso de llaves físicas, sustituyéndolas por un intercambio de claves IVR. Este método optimiza la logística de apertura y cierre de bóvedas y cofres de seguridad."
+      },
+      "card3": {
+        "title": "Registro detallado",
+        "text": "Nuestro sistema utiliza claves de un solo uso, lo que garantiza que cada apertura y cierre sea único. Esto aumenta la protección y dificulta cualquier intento de duplicación o acceso no autorizado."
+      }
+    },
+    "footer": {
+      "contact": {
+        "title": "Contacto",
+        "phone": "Teléfono: +52 56 3468 9506",
+        "address": "Dirección física"
+      },
+      "support": {
+        "title": "Guías",
+        "guide1": "Guía rápida: claves de emergencia",
+        "guide2": "Guía rápida: claves randómicas",
+        "guide3": "Guía: operadores y cerraduras",
+        "manual": "Manual de apertura de cerraduras"
+      },
+      "follow": {
+        "title": "Asistencia"
+      },
+      "links": {
+        "title": "Enlaces rápidos",
+        "app": "Prueba nuestra aplicación",
+        "certifications": "Certificaciones"
+      },
+      "copyright":
+        "Copyright © 2025 SIGLO | <a href='https://www.siglomx.com' style='color: white;'>www.siglomx.com</a> | <a href='paginas/avisodeprivacidad.html' style='color: white; text-decoration: underline;'>Aviso de privacidad</a> | Todos los derechos reservados."
+    },
+    "cookies": {
+      "message": "Usamos cookies para recordar tu idioma. ¿Aceptas?",
+      "accept": "Aceptar",
+      "decline": "Rechazar"
+    }
+  }
+  
