@@ -737,17 +737,15 @@ tr:nth-child(even) {
 }
 
 .grid-destacados {
- 
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 2rem;
   margin-top: 2rem;
   color: white;
-  margin:1rem;
+  margin: 1rem;
 }
 
-.tarjeta-destacado { 
-	
+.tarjeta-destacado {
   color: white;
   background: #e65100;
   padding: 2rem;
@@ -971,4 +969,74 @@ body {
     bottom: 0;
     gap: 10px;
   }
+}
+
+/* Video estilos */
+.banner1 {
+  display: flex;
+  position: relative;
+  align-self: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #25d366;
+}
+
+.video-banner {
+  margin: 50px;
+  width: 80%;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  aspect-ratio: 16/9;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Barra de progreso */
+.progress-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 7px;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 10;
+  cursor: pointer;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #ff5e00;
+  transition: width 0.1s linear;
+}
+
+/* Botón de mute */
+.mute-btn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }

@@ -1,3 +1,83 @@
+ // codigo de video
+      const tag = document.createElement("script");
+      tag.src = "https://www.youtube.com/iframe_api";
+      document.body.appendChild(tag);
+
+      let player;
+      let isMuted = true;
+
+      function onYouTubeIframeAPIReady() {
+        player = new YT.Player("yt-video", {
+          events: {
+            onReady: onPlayerReady,
+            onStateChange: onPlayerStateChange,
+          },
+        });
+      }
+
+      function onPlayerReady() {
+        setInterval(updateProgressBar, 200);
+      }
+
+      function updateProgressBar() {
+        if (player && player.getDuration) {
+          const duration = player.getDuration();
+          const currentTime = player.getCurrentTime();
+          const percent = (currentTime / duration) * 100;
+          document.getElementById("progressBar").style.width = percent + "%";
+        }
+      }
+
+      function onPlayerStateChange(event) {
+        if (event.data === YT.PlayerState.ENDED) {
+          document.getElementById("progressBar").style.width = "0%";
+        }
+      }
+
+      // Click para saltar a una parte del video
+      const progressContainer = document.getElementById("progressContainer");
+      progressContainer.addEventListener("click", function (e) {
+        if (player && player.getDuration) {
+          const rect = this.getBoundingClientRect();
+          const clickX = e.clientX - rect.left;
+          const percent = clickX / rect.width;
+          const newTime = player.getDuration() * percent;
+          player.seekTo(newTime, true);
+        }
+      });
+
+      // Arrastrar para buscar en el video
+      let isDragging = false;
+      progressContainer.addEventListener(
+        "mousedown",
+        () => (isDragging = true)
+      );
+      window.addEventListener("mouseup", () => (isDragging = false));
+      window.addEventListener("mousemove", function (e) {
+        if (isDragging && player && player.getDuration) {
+          const rect = progressContainer.getBoundingClientRect();
+          let moveX = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+          const percent = moveX / rect.width;
+          const newTime = player.getDuration() * percent;
+          player.seekTo(newTime, true);
+        }
+      });
+
+      // Botón de mute
+      document.getElementById("muteBtn").addEventListener("click", function () {
+        isMuted = !isMuted;
+        if (isMuted) {
+          player.mute();
+          this.textContent = "🔇";
+        } else {
+          player.unMute();
+          this.textContent = "🔊";
+        }
+      });
+    
+
+
+
 // Mostrar banner si no hay consentimiento
 if (!document.cookie.includes('cookieConsent=true')) {
   document.getElementById('cookieConsent').style.display = 'block';
@@ -21,18 +101,33 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-function redirectPDF() {
-    const currentLang = i18next.language; // usa el idioma actual de i18next
-  
-    if (currentLang === 'es') {
-      window.location.href = '../archivos/SIGLO_ESP_FLYERES.pdf';
-    } else if (currentLang === 'en') {
-      window.location.href = '../archivos/FLYERES_INGLES.pdf';
-    } else {
-      window.location.href = '../archivos/SIGLO_ESP_FLYERES.pdf'; // idioma por defecto
-    }
-  }
 
+function redirectPDF(tipo) {
+  const currentLang = i18next.language;
+
+  const rutas = {
+    flyer: {
+      es: '../archivos/SIGLO_ESP_FLYERES.pdf',
+      en: '../archivos/FLYERES_INGLES.pdf',
+    },
+    brochureV: {
+      es: '../archivos/brochure/SIGLO_PRES_V_ESP.pdf',
+      en: '../archivos/brochure/SIGLO_PRES_V_ING.pdf',
+    },
+    brochureH: {
+      es: '../archivos/brochure/SIGLO_PRES_H_ESP.pdf',
+      en: '../archivos/brochure/SIGLO_PRES_H_ING.pdf',
+    },
+  };
+
+  const ruta = rutas[tipo]?.[currentLang] || rutas[tipo]?.es;
+
+  if (ruta) {
+    window.location.href = ruta;
+  } else {
+    console.error('Archivo no encontrado para:', tipo, currentLang);
+  }
+}
 // <!-- menu hamburguesa -->
      
                function toggleMenu() {
@@ -89,3 +184,6 @@ document.addEventListener('click', function(e) {
 
   carousel.addEventListener('slid.bs.carousel', animateCaptions);
   window.addEventListener('load', animateCaptions); // animación en carga inicial
+
+
+ 
