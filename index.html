@@ -54,19 +54,25 @@
       <div class="dropdown">
         <button class="dropbtn" onclick="toggleDropdown(event)" data-i18n="header.about.title">Documentos</button>
         <div class="dropdown-content">
-          <a onclick="redirectPDF()" data-i18n="header.about.history">Promotional</a>
-          <a onclick="redirectPDF()" data-i18n="header.about.team">SIGLO Brochure</a>
-          <a onclick="redirectPDF()" data-i18n="header.about.brochure">Brochure horizontal</a>
-          <a href="http://127.0.0.1:51280/archivos/01.%20GUIA_RAPIDA_CLAVES_DE_EMERGENCIA.pdf" data-i18n="header.about.guide01">Guia de apertura</a>
-          <a href="http://127.0.0.1:51280/archivos/02.%20GUIA_RAPIDA_CLAVES_RANDOMICAS.pdf" data-i18n="header.about.guide02">Guia de claves</a>
-          <a href="http://127.0.0.1:51280/archivos/03.%20SIGLO_GUIA_RAPIDA_OPERADORES_Y_CERRADURAS.pdf" data-i18n="header.about.guide03">Guia de registro</a>
-          <a href="http://127.0.0.1:51280/archivos/CAS_MANUAL_APERTURA_DE_CERRADURAS.pdf" data-i18n="header.about.Manual">Manual triptico</a>
+        <a onclick="redirectPDF('flyer')" data-i18n="header.about.history" target="_blank">Promotional</a>
+        <a onclick="redirectPDF('brochureV')" data-i18n="header.about.team" target="_blank">SIGLO Brochure</a>
+        <a onclick="redirectPDF('brochureH')" data-i18n="header.about.brochure" target="_blank">Brochure horizontal</a>
+        <a href="archivos/01. GUIA_RAPIDA_CLAVES_DE_EMERGENCIA.pdf" data-i18n="header.about.guide01" target="_blank">Guia de apertura</a>
+        <a href="archivos/02. GUIA_RAPIDA_CLAVES_RANDOMICAS.pdf" data-i18n="header.about.guide02" target="_blank">Guia de claves</a>
+        <a href="archivos/03. SIGLO_GUIA_RAPIDA_OPERADORES_Y_CERRADURAS.pdf" data-i18n="header.about.guide03" target="_blank">Guia de registro</a>
+        <a href="archivos/CAS_MANUAL_APERTURA_DE_CERRADURAS.pdf" data-i18n="header.about.Manual" target="_blank">Manual triptico</a>
         </div>
       </div>
   
       <a href="mailto:contacto@siglomx.com" data-i18n="header.support">Soporte</a>
   
       <a href="https://wa.link/zwnfxf" class="buy-button" data-i18n="header.buy">Comprar</a>
+         <div class="language-switcher">
+  <select id="languageSwitcher" >
+    <option value="es">ES</option>
+    <option value="en">EN</option>
+  </select>
+</div>
     </div>
   </header>
   
@@ -112,38 +118,100 @@
 
                      <!-- Seccion de modalidades  -->
                      <h2 class="titulo" data-i18n="modalities.title"id="full">MODALIDADES</h2>
-                     <div class="row text-center">
-                       <div class="col-md-6 modali"  >
-                         <div class="h-100 p-5 text-bg-dark rounded-3">
-                           <div class="row featurette">
-                             <div class="col-md-7">
-                               <h2 class="featurette-heading titulo" data-i18n="modalities.full.title">Full</h2>
-                               <p class="lead" data-i18n="modalities.full.item1">Panel + Tranca</p>
-                               <p class="lead" data-i18n="modalities.full.item2">+ Caja de Baterías</p>
-                               <p class="lead" data-i18n="modalities.full.item3">Fuente de poder -120v</p>
-                             </div>
-                             <div class="col-md-5">
-                               <img class="featurette-image img-fluid mx-auto" src="img/concepto.webp" alt="Generic placeholder image">
-                             </div>
-                           </div>
-                         </div>
-                       </div>
-                       <div class="col-md-6 modali" id="compacta">
-                         <div class="h-100 p-5 bg-body-tertiary border rounded-3">
-                           <div class="row featurette">
-                             <div class="col-md-7">
-                               <h2 class="featurette-heading titulo" data-i18n="modalities.compact.title">Compacta</h2>
-                               <p class="lead" data-i18n="modalities.compact.item1">Panel Móvil</p>
-                               <p class="lead" data-i18n="modalities.compact.item2">+ “n” Trancas</p>
-                             </div>
-                             <div class="col-md-5">
-                               <img class="featurette-image img-fluid mx-auto" src="img/image3.webp" alt="Generic placeholder image">
-                             </div>
-                           </div>
-                         </div>
-                       </div>
-                     </div>
-                     
+
+                      <!-- Aqui inicia Carousel             -->
+                        <div class="carousel-container">
+                        <button class="nav-btn prev">&#10094;</button>
+                        <div class="carousel-track">
+                          <!-- Modal 1 -->
+                          <div class="modal1">
+                            <div class="modal-left">
+                              <img
+                                src="img/concepto.webp"
+                                alt="Producto"
+                              />
+                            </div>
+                            <div class="modal-right">
+                              <span style="font-size: 0.75rem; color: #f59e0b"
+                                >NUEVO LANZAMIENTO</span
+                              >
+                              <h2>Cerradura Siglo — versión Compacta</h2>
+                              <p>
+                                Una cerradura digital compacta, segura y elegante. Controla el
+                                acceso desde tu móvil, con diseño minimalista y batería de larga
+                                duración.
+                              </p>
+                              <div class="price">$199.99 <del>$249.99</del></div>
+                              <div class="features">
+                                <div class="feature">Panel móvil</div>
+                                <div class="feature">N trancas — Sin herramientas</div>
+                              </div>
+                              <ul class="specs">
+                                <li>Material: Aleación + ABS</li>
+                                <li>Conectividad: Bluetooth 5.1 / Wi-Fi</li>
+                                <li>Dimensiones: 120×55×45 mm</li>
+                                <li>Peso: 280 g</li>
+                              </ul>
+                              <div class="buttons">
+                                <button class="buy-btn">Comprar ahora</button>
+                                <button class="view-btn">Ver versión Full</button>
+                              </div>
+                              <p>
+                                Más info:
+                                <a href="mailto:info@cerradurasiglo.com"
+                                  >info@cerradurasiglo.com</a
+                                >
+                              </p>
+                            </div>
+                          </div>
+
+                          <!-- Modal 2 -->
+                          <div class="modal1">
+                            <div class="modal-left">
+                              <img
+                                src="img/image3.webp"
+                                alt="Producto"
+                              />
+                            </div>
+                            <div class="modal-right">
+                              <span style="font-size: 0.75rem; color: #f59e0b"
+                                >NUEVO LANZAMIENTO</span
+                              >
+                              <h2>Cerradura Siglo — versión Compacta</h2>
+                              <p>
+                                Una cerradura digital compacta, segura y elegante. Controla el
+                                acceso desde tu móvil, con diseño minimalista y batería de larga
+                                duración.
+                              </p>
+                              <div class="price">$199.99 <del>$249.99</del></div>
+                              <div class="features">
+                                <div class="feature">Panel móvil</div>
+                                <div class="feature">N trancas — Sin herramientas</div>
+                              </div>
+                              <ul class="specs">
+                                <li>Material: Aleación + ABS</li>
+                                <li>Conectividad: Bluetooth 5.1 / Wi-Fi</li>
+                                <li>Dimensiones: 120×55×45 mm</li>
+                                <li>Peso: 280 g</li>
+                              </ul>
+                              <div class="buttons">
+                                <button class="buy-btn">Comprar ahora</button>
+                                <button class="view-btn">Ver versión Full</button>
+                              </div>
+                              <p>
+                                Más info:
+                                <a href="mailto:info@cerradurasiglo.com"
+                                  >info@cerradurasiglo.com</a
+                                >
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <button class="nav-btn next">&#10095;</button>
+                      </div>
+
+                       <!-- aqui se acaba el carrousel -->
+
 
                 <div class="lock-control">
                   <div class="contenido">
@@ -192,19 +260,19 @@
                 <h2 class="titulo" data-i18n="applications.title">APLICACIONES</h2>
                 <div class="containerAPL">
                   <div class="content">
-                    <img src="img/image2.webp" alt="Cajas Fuertes">
+                    <img src="img/icono1.webp" alt="Cajas Fuertes">
                     <h2 class="aplicacion" data-i18n="applications.safeBoxes">CAJAS FUERTES</h2>
                   </div>
                   <div class="content">
-                    <img src="img/atm.webp" alt="Cajeros Automáticos">
+                    <img src="img/icono2.webp" alt="Cajeros Automáticos">
                     <h2 class="aplicacion" data-i18n="applications.atms">CAJEROS AUTOMÁTICOS</h2>
                   </div>
                   <div class="content">
-                    <img src="img/boveda.webp" alt="Bóvedas">
+                    <img src="img/icono3.webp" alt="Bóvedas">
                     <h2 class="aplicacion" data-i18n="applications.vaults">BÓVEDAS</h2>
                   </div>
                   <div class="content">
-                    <img src="img/camion.webp" alt="Camiones Blindados">
+                    <img src="img/icono4.webp" alt="Camiones Blindados">
                     <h2 class="aplicacion" data-i18n="applications.armoredTrucks">CAMIONES BLINDADOS</h2>
                   </div>
                 </div>
@@ -242,6 +310,54 @@
                   </div>
                 </div>
                 
+
+                <section class="app-download" id="descarga-app">
+                  <div class="app-download-inner">
+                    <div class="text">
+                      <h2>Descarga nuestra aplicación</h2>
+                      <p>
+                        Accede a todas las funciones de forma rápida y segura desde tu
+                        dispositivo móvil.
+                      </p>
+
+                      <div class="store-badges">
+                        <!-- App Store oficial -->
+                        <a
+                          href="https://apps.apple.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <img
+                            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Disponible en App Store"
+                            height="70" style="padding: 8px;"
+                          />
+                        </a>
+
+                        <!-- Google Play oficial -->
+                        <a
+                          href="https://play.google.com/store"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <img
+                            src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png"
+                            alt="Disponible en Google Play"
+                            height="70"
+                          />
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="mockup">
+                      <img
+                        src="img/icon-app.webp"
+                        alt="Vista previa de la app"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                </section>
           
            </div>  <!-- end container -->
           

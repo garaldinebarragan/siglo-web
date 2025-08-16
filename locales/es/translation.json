@@ -8,11 +8,14 @@
         "offers": "Ofertas"
       },
       "about": {
-        "title": "Conócenos",
-        "history": "Promocional",
-        "team": "SIGLO",
-        "certifications": "Certificaciones",
-        "sustainability": "Sustentabilidad"
+          "title": "Documentos",
+          "history": "Promotional",
+          "team": "SIGLO Brochure",
+          "brochure": "Brochure horizontal",
+          "guide01": "Guia de apertura",
+          "guide02": "Guia de claves",
+          "guide03": "Guia de registro",
+          "Manual": "Manual triptico"
       },
       "support": "Soporte",
       "buy": "Comprar"

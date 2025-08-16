@@ -8,7 +8,12 @@
         "about": {
           "title": "About us",
           "history": "Promotional",
-          "team": "SIGLO"
+          "team": "SIGLO Brochure",
+          "brochure": "Horizontal brochure",
+          "guide01": "Opening guide",
+          "guide02": "Key's guide",
+          "guide03": "Register's guide",
+          "Manual": "Tri-fold manual"
         },
         "support": "Support",
         "buy": "Buy"
