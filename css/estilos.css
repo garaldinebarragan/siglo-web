@@ -984,7 +984,7 @@ iframe {
 /*personalizar carousel*/
 .carousel-container {
   margin: 0 auto;
-  width: 90%;
+  width: 95%;
   max-width: 100%;
   overflow: hidden;
   position: relative;
@@ -1012,6 +1012,7 @@ iframe {
 }
 .modal-right {
   margin: 50px;
+  width: 90%;
 }
 
 .modal-left {
@@ -1076,6 +1077,7 @@ p {
   font-weight: bold;
 }
 .buy-btn {
+  width: 30%;
   background: linear-gradient(to right, #ff512f, #f09819);
   color: #fff;
 }
@@ -1108,4 +1110,52 @@ a {
 }
 .next {
   right: 10px;
+}
+
+@media (max-width: 900px) {
+  .carousel-container {
+    margin: auto;
+    width: 90%;
+    max-width: 700px;
+  }
+  .modal1 {
+    flex-direction: column;
+  }
+  .modal-left,
+  .modal-right {
+    flex: unset;
+    width: 100%;
+  }
+  .modal-left {
+    padding: 10px;
+  }
+  .modal-right {
+    margin: 10px;
+    padding: 15px;
+  }
+  .buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .carousel-container {
+    margin: auto;
+    width: 90%;
+    max-width: 300px;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+  p {
+    font-size: 0.85rem;
+  }
+  .feature,
+  .specs {
+    font-size: 0.75rem;
+  }
+  .buttons button {
+    padding: 8px;
+    font-size: 0.85rem;
+  }
 }

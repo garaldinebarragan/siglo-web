@@ -169,7 +169,7 @@
 
 
       // <!-- Aqui esta las animaciones del carousel -->
- const track = document.querySelector(".carousel-track");
+      const track = document.querySelector(".carousel-track");
       const totalSlides = document.querySelectorAll(".modal1").length;
       let index = 0;
 
@@ -181,7 +181,7 @@
       setInterval(() => {
         index = (index + 1) % totalSlides;
         updateCarousel();
-      }, 3000);
+      }, 9000);
 
       // Opcional: mantener los botones de navegación
       const prevBtn = document.querySelector(".prev");
