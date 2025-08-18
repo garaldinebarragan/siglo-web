@@ -196,3 +196,6 @@
         index = (index + 1) % totalSlides;
         updateCarousel();
       });
+
+
+      

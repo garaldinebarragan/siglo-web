@@ -68,11 +68,19 @@
   
       <a href="https://wa.link/zwnfxf" class="buy-button" data-i18n="header.buy">Comprar</a>
          <div class="language-switcher">
-  <select id="languageSwitcher" >
-    <option value="es">ES</option>
-    <option value="en">EN</option>
-  </select>
+  <div class="selected">
+    <img src="https://flagcdn.com/w40/mx.png" alt="México">
+  </div>
+  <ul class="options">
+    <li data-value="es">
+      <img src="https://flagcdn.com/w40/mx.png" alt="México">
+    </li>
+    <li data-value="en">
+      <img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos">
+    </li>
+  </ul>
 </div>
+
     </div>
   </header>
   
@@ -124,78 +132,68 @@
                         <button class="nav-btn prev">&#10094;</button>
                         <div class="carousel-track">
                           <!-- Modal 1 -->
-                        <div class="modal1">
-                        <div class="modal-left">
+                                              
+                                                
+                                                <!-- Modal 1 - FULL -->
+                          <div class="modal1">
+                          <div class="modal-left">
                           <img src="img/concepto.webp" alt="Cerradura Full"/>
-                        </div>
-                        <div class="modal-right">
-                          <span style="font-size:0.75rem; color:#f59e0b;">VERSIÓN FULL</span>
-                          <h2>Cerradura Siglo — versión Full</h2>
-                          <p>
-                            La versión <strong>Full</strong> está pensada para quienes buscan 
-                            máxima seguridad y autonomía. Incluye todos los componentes necesarios 
-                            para una instalación completa en hogares, oficinas o negocios.
-                          </p>
+                          </div>
+                          <div class="modal-right">
+                          <span style="font-size:0.75rem; color:#f59e0b;" data-i18n="modalities.full.label"></span>
+                          <h2 data-i18n="modalities.full.title"></h2>
+                          <p data-i18n="modalities.full.description"></p>
 
                           <div class="features">
-                            <div class="feature">Alta seguridad</div>
-                            <div class="feature">Energía confiable</div>
+                            <div class="feature" data-i18n="modalities.full.features.0"></div>
+                            <div class="feature" data-i18n="modalities.full.features.1"></div>
                           </div>
 
                           <ul class="specs">
-                            <li>Panel + Tranca</li>
-                            <li>Caja de Baterías integrada</li>
-                            <li>Opción de Fuente de poder 120v</li>
+                            <li data-i18n="modalities.full.specs.0"></li>
+                            <li data-i18n="modalities.full.specs.1"></li>
+                            <li data-i18n="modalities.full.specs.2"></li>
                           </ul>
 
-                          <p style="font-size:0.85rem; color:#ccc;">
-                            Ideal para quienes necesitan un sistema robusto, con respaldo de energía 
-                            constante y máxima confiabilidad en seguridad.
-                          </p>
+                          <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.full.note"></p>
 
                           <div class="buttons">
-                            <button class="buy-btn">Comprar versión Full</button>
+                            <button class="buy-btn" data-i18n="modalities.full.buyBtn"></button>
                           </div>
-                          <p>Más info: <a href="mailto:info@cerradurasiglo.com">info@cerradurasiglo.com</a></p>
-                        </div>
-                        </div>
+                          <p><span data-i18n="modalities.full.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
+                          </div>
+                          </div>
 
 
-                          <!-- Modal 2 -->
-                        <div class="modal1">
-                        <div class="modal-left">
+                          <!-- Modal 2 - COMPACT -->
+                          <div class="modal1">
+                          <div class="modal-left">
                           <img src="img/image3.webp" alt="Cerradura Compacta"/>
-                        </div>
-                        <div class="modal-right">
-                          <span style="font-size:0.75rem; color:#f59e0b;">VERSIÓN COMPACTA</span>
-                          <h2>Cerradura Siglo — versión Compacta</h2>
-                          <p>
-                            La versión <strong>Compacta</strong> está diseñada para ofrecer 
-                            flexibilidad y movilidad. Es ligera, fácil de instalar y se adapta 
-                            a múltiples aplicaciones.
-                          </p>
+                          </div>
+                          <div class="modal-right">
+                          <span style="font-size:0.75rem; color:#f59e0b;" data-i18n="modalities.compact.label"></span>
+                          <h2 data-i18n="modalities.compact.title"></h2>
+                          <p data-i18n="modalities.compact.description"></p>
 
                           <div class="features">
-                            <div class="feature">Diseño minimalista</div>
-                            <div class="feature">Instalación sencilla</div>
+                            <div class="feature" data-i18n="modalities.compact.features.0"></div>
+                            <div class="feature" data-i18n="modalities.compact.features.1"></div>
                           </div>
 
                           <ul class="specs">
-                            <li>Panel Móvil</li>
-                            <li>“n” Trancas adaptables</li>
+                            <li data-i18n="modalities.compact.specs.0"></li>
+                            <li data-i18n="modalities.compact.specs.1"></li>
                           </ul>
 
-                          <p style="font-size:0.85rem; color:#ccc;">
-                            Una opción que reduce costos en dispositivos de seguridad y 
-                            amplía las posibilidades de aplicación en distintos entornos.
-                          </p>
+                          <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.compact.note"></p>
 
                           <div class="buttons">
-                            <button class="buy-btn">Comprar versión Compacta</button>
+                            <button class="buy-btn" data-i18n="modalities.compact.buyBtn"></button>
                           </div>
-                          <p>Más info: <a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
-                        </div>
-                      </div>
+                          <p><span data-i18n="modalities.compact.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
+                          </div>
+                          </div>
+
 
 
 
@@ -211,7 +209,7 @@
                 <div class="lock-control">
                   <div class="contenido">
                     <h2 class="titulo" data-i18n="advantages.title">VENTAJAS</h2>
-                    <p data-i18n="advantages.description">
+                    <p data-i18n="advantages.description" style="width: 60% ;">
                       La cerradura SIGLO, fue diseñada pensando en los más altos estándares de seguridad, tanto
                       para el traslado de valores cómo para el ámbito bancario y comercial.
                     </p>
@@ -306,6 +304,72 @@
                 </div>
                 
 
+
+
+                <section class="cas-modern">
+                <div class="containerCAS">
+                  <!-- Sección de Imagen -->
+                  <div class="image-container">
+                    <img src="img/cas-phone.webp" alt="Interfaz CAS" class="main-image">
+                    
+                    <!-- Elementos decorativos flotantes -->
+                    <div class="floating-element floating-element-1">
+                      <img src="img/cas-lock.webp" alt="Cerradura Segura" class="w-full">
+                    </div>
+                    
+                    <div class="floating-element floating-element-2">
+                      <img src="img/cas-shield.webp" alt="Escudo de Seguridad" class="w-full">
+                    </div>
+                  </div>
+
+                  <!-- Sección de Contenido -->
+                  <div class="contentCAS">
+                    <span class="badge">Atención Segura</span>
+                    <h2>CAS — Central de Aperturas y Seguimiento</h2>
+                    
+                    <p>
+                      <strong class="highlight">CAS</strong> ofrece una atención <span class="highlight">ágil, segura y eficiente</span> 
+                      en los procesos de apertura y cierre de nuestras cerraduras electrónicas.
+                    </p>
+                    
+                    <div class="featuresCAS">
+                      <div class="feature-item">
+                          <span class="feature-icon">🔒</span>
+                        <span>Control de acceso remoto con códigos dinámicos en tiempo real</span>
+                      </div>
+                      
+                      <div class="feature-item">
+                        <span class="feature-icon">🔒</span>
+                        <span>Atencion las 24 horas, todos los dias de la semana</span>
+                      </div>
+                      
+                      <div class="feature-item">
+                        <span>Proceso totalmente automatizado sin intervención humana</span>
+                      </div>
+                    </div>
+                    
+                    <p>
+                      Hemos automatizado este servicio mediante un sistema <strong class="highlight">IVR (Respuesta de Voz Interactiva)</strong>, 
+                      que permite realizar aperturas y cierres en <span class="highlight">tiempo real</span>, sin demoras ni intermediarios.
+                    </p>
+                    
+                    <div class="testimonial-card">
+                      <p class="testimonial-text">
+                        "Tu seguridad al alcance de una llamada, <strong>CAS</strong> lo hace posible."
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Elementos de fondo decorativos -->
+                <div class="bg-blur bg-blur-1"></div>
+                <div class="bg-blur bg-blur-2"></div>
+              </section>
+
+
+
+
+                <!-- Seccion de descarga de la app -->
                 <section class="app-download" id="descarga-app">
                   <div class="app-download-inner">
                     <div class="text">
@@ -318,7 +382,7 @@
                       <div class="store-badges">
                         <!-- App Store oficial -->
                         <a
-                          href="https://apps.apple.com/"
+                          href="https://apps.apple.com/mx/app/siglo-app/id6738792644?l=en-GB"
                           target="_blank"
                           rel="noopener noreferrer"
                         >
@@ -331,7 +395,7 @@
 
                         <!-- Google Play oficial -->
                         <a
-                          href="https://play.google.com/store"
+                          href="https://play.google.com/store/apps/details?id=com.techmagui.sigloapp"
                           target="_blank"
                           rel="noopener noreferrer"
                         >

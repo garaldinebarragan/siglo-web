@@ -42,19 +42,29 @@
     "title": "CONCEPT",
     "text": "The SIGLO electronic lock is a high-security locking device that incorporates a RANDOM code system in its unlocking process, designed to safeguard high-value equipment."
   },
-  "modalities": {
-    "title": "MODALITIES",
-    "full": {
-      "title": "Full",
-      "item1": "Panel + Lock",
-      "item2": "+ Battery Box",
-      "item3": "Power supply -120v"
+    "modalities": {
+      "title": "MODALITIES",
+      "full": {
+        "label": "FULL VERSION",
+        "title": "Siglo Lock — Full Version",
+        "description": "The Full version is designed for those who seek maximum security and autonomy. It includes all the necessary components for a complete installation in homes, offices, or businesses.",
+        "features": ["High security", "Reliable power supply"],
+        "specs": ["Panel + Bolt", "Integrated Battery Box", "120v Power supply option"],
+        "note": "Ideal for those who need a robust system, with constant power backup and maximum security reliability.",
+        "buyBtn": "Buy Full Version",
+        "contact": "More info: info@cerradurasiglo.com"
+      },
+      "compact": {
+        "label": "COMPACT VERSION",
+        "title": "Siglo Lock — Compact Version",
+        "description": "The Compact version is designed to offer flexibility and mobility. It is lightweight, easy to install, and adapts to multiple applications.",
+        "features": ["Minimalist design", "Easy installation"],
+        "specs": ["Mobile Panel", "Adaptable 'n' Bolts"],
+        "note": "An option that reduces costs in security devices and expands application possibilities in different environments.",
+        "buyBtn": "Buy Compact Version",
+        "contact": "More info:"
+      }
     },
-    "compact": {
-        "title": "Compact",
-        "item1": "Mobile Panel",
-        "item2": "+ “n” Locks"
-      }},
     
         "advantages": {
           "title": "ADVANTAGES",
@@ -155,4 +165,5 @@
     "accept": "Accept",
     "decline": "Decline"
   }
+
 }

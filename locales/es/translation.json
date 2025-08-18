@@ -47,15 +47,24 @@
     "modalities": {
       "title": "MODALIDADES",
       "full": {
-        "title": "Full",
-        "item1": "Panel + Tranca",
-        "item2": "+ Caja de baterías",
-        "item3": "Fuente de poder -120 V"
+        "label": "VERSIÓN FULL",
+        "title": "Cerradura Siglo — versión Full",
+        "description": "La versión Full está pensada para quienes buscan máxima seguridad y autonomía. Incluye todos los componentes necesarios para una instalación completa en hogares, oficinas o negocios.",
+        "features": ["Alta seguridad", "Energía confiable"],
+        "specs": ["Panel + Tranca", "Caja de Baterías integrada", "Opción de Fuente de poder 120v"],
+        "note": "Ideal para quienes necesitan un sistema robusto, con respaldo de energía constante y máxima confiabilidad en seguridad.",
+        "buyBtn": "Comprar versión Full",
+        "contact": "Más info: info@cerradurasiglo.com"
       },
       "compact": {
-        "title": "Compacta",
-        "item1": "Panel móvil",
-        "item2": "+ “n” Trancas"
+        "label": "VERSIÓN COMPACTA",
+        "title": "Cerradura Siglo — versión Compacta",
+        "description": "La versión Compacta está diseñada para ofrecer flexibilidad y movilidad. Es ligera, fácil de instalar y se adapta a múltiples aplicaciones.",
+        "features": ["Diseño minimalista", "Instalación sencilla"],
+        "specs": ["Panel Móvil", "“n” Trancas adaptables"],
+        "note": "Una opción que reduce costos en dispositivos de seguridad y amplía las posibilidades de aplicación en distintos entornos.",
+        "buyBtn": "Comprar versión Compacta",
+        "contact": "Más info:"
       }
     },
     "advantages": {
@@ -157,5 +166,6 @@
       "accept": "Aceptar",
       "decline": "Rechazar"
     }
+  
   }
   

@@ -59,3 +59,45 @@ document.getElementById('languageSwitcher').addEventListener('change', function(
     }
   });
 });
+
+
+const switcher = document.querySelector('.language-switcher');
+const selected = switcher.querySelector('.selected');
+const options = switcher.querySelector('.options');
+const optionItems = options.querySelectorAll('li');
+
+// Mostrar/ocultar opciones al hacer click en la parte seleccionada
+selected.addEventListener('click', () => {
+  options.style.display = options.style.display === 'block' ? 'none' : 'block';
+});
+
+// Cambiar idioma y actualizar selector al elegir una opción
+optionItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const newLang = item.getAttribute('data-value');
+    const imgSrc = item.querySelector('img').src;
+    const text = item.querySelector('span').innerText;
+
+    // Actualiza la parte seleccionada
+    selected.querySelector('img').src = imgSrc;
+    selected.querySelector('span').innerText = text;
+
+    // Cierra el dropdown
+    options.style.display = 'none';
+
+    // Cambia idioma con i18next
+    i18next.changeLanguage(newLang, (err, t) => {
+      if (!err) {
+        updateContent(); // tu función que actualiza textos
+        setCookie('preferred_language', newLang);
+      }
+    });
+  });
+});
+
+// Cerrar dropdown si se hace click fuera
+document.addEventListener('click', (e) => {
+  if (!switcher.contains(e.target)) {
+    options.style.display = 'none';
+  }
+});
