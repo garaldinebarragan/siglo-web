@@ -87,24 +87,37 @@
               
             <div class="banner1">
             <div class="video-banner">
-            <div class="video-container">
-              <iframe
-                id="yt-video"
-                src="https://www.youtube.com/embed/A91bNx7ADIU?enablejsapi=1&autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&disablekb=1&fs=0&showinfo=0&iv_load_policy=3&loop=1&playlist=A91bNx7ADIU"
-                frameborder="0"
-                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              ></iframe>
+      <div class="video-container">
+        <iframe
+          id="yt-video"
+          src="https://www.youtube.com/embed/A91bNx7ADIU?enablejsapi=1&autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&disablekb=1&fs=0&showinfo=0&iv_load_policy=3&loop=1&playlist=A91bNx7ADIU"
+          allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+        ></iframe>
+        <!-- Shield para clics -->
+        <div id="clickShield" class="click-shield"></div>
+      </div>
 
-              <!-- Barra de progreso -->
-              <div class="progress-container" id="progressContainer">
-                <div class="progress-bar" id="progressBar"></div>
-              </div>
+      <!-- Botón fullscreen -->
 
-              <!-- Botón de mute -->
-              <button id="muteBtn" class="mute-btn">🔇</button>
-            </div>
-          </div>
+      <!-- Barra de progreso -->
+      <div class="progress-container" id="progressContainer">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <!-- Botones -->
+      <div class="buttons-container">
+        <button id="restartBtn" class="control-btn" title="Reiniciar video">
+          ↻
+        </button>
+        <button
+          id="muteBtn"
+          class="control-btn"
+          title="Silenciar/Activar sonido"
+        >
+          🔇
+        </button>
+      </div>
+    </div>
             </div>
 
             
@@ -303,68 +316,6 @@
                   </div>
                 </div>
                 
-
-
-
-                <section class="cas-modern">
-                <div class="containerCAS">
-                  <!-- Sección de Imagen -->
-                  <div class="image-container">
-                    <img src="img/cas-phone.webp" alt="Interfaz CAS" class="main-image">
-                    
-                    <!-- Elementos decorativos flotantes -->
-                    <div class="floating-element floating-element-1">
-                      <img src="img/cas-lock.webp" alt="Cerradura Segura" class="w-full">
-                    </div>
-                    
-                    <div class="floating-element floating-element-2">
-                      <img src="img/cas-shield.webp" alt="Escudo de Seguridad" class="w-full">
-                    </div>
-                  </div>
-
-                  <!-- Sección de Contenido -->
-                  <div class="contentCAS">
-                    <span class="badge">Atención Segura</span>
-                    <h2>CAS — Central de Aperturas y Seguimiento</h2>
-                    
-                    <p>
-                      <strong class="highlight">CAS</strong> ofrece una atención <span class="highlight">ágil, segura y eficiente</span> 
-                      en los procesos de apertura y cierre de nuestras cerraduras electrónicas.
-                    </p>
-                    
-                    <div class="featuresCAS">
-                      <div class="feature-item">
-                          <span class="feature-icon">🔒</span>
-                        <span>Control de acceso remoto con códigos dinámicos en tiempo real</span>
-                      </div>
-                      
-                      <div class="feature-item">
-                        <span class="feature-icon">🔒</span>
-                        <span>Atencion las 24 horas, todos los dias de la semana</span>
-                      </div>
-                      
-                      <div class="feature-item">
-                        <span>Proceso totalmente automatizado sin intervención humana</span>
-                      </div>
-                    </div>
-                    
-                    <p>
-                      Hemos automatizado este servicio mediante un sistema <strong class="highlight">IVR (Respuesta de Voz Interactiva)</strong>, 
-                      que permite realizar aperturas y cierres en <span class="highlight">tiempo real</span>, sin demoras ni intermediarios.
-                    </p>
-                    
-                    <div class="testimonial-card">
-                      <p class="testimonial-text">
-                        "Tu seguridad al alcance de una llamada, <strong>CAS</strong> lo hace posible."
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Elementos de fondo decorativos -->
-                <div class="bg-blur bg-blur-1"></div>
-                <div class="bg-blur bg-blur-2"></div>
-              </section>
 
 
 

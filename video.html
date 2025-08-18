@@ -13,18 +13,22 @@
         overflow: hidden;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
         aspect-ratio: 16/9;
+        margin: 0 auto;
+        background-color: #000;
       }
 
       .video-container {
         position: relative;
         width: 100%;
         height: 100%;
+        pointer-events: none; /* desactiva eventos por defecto */
       }
 
       iframe {
         width: 100%;
         height: 100%;
         border: none;
+        pointer-events: none; /* evita clics sobre el iframe */
       }
 
       /* Barra de progreso */
@@ -37,6 +41,7 @@
         background: rgba(255, 255, 255, 0.2);
         z-index: 10;
         cursor: pointer;
+        pointer-events: auto;
       }
 
       .progress-bar {
@@ -46,12 +51,18 @@
         transition: width 0.1s linear;
       }
 
-      /* Botón de mute */
-      .mute-btn {
+      /* Contenedor de botones */
+      .buttons-container {
         position: absolute;
         bottom: 15px;
         right: 15px;
         z-index: 10;
+        display: flex;
+        gap: 10px;
+        pointer-events: auto;
+      }
+
+      .control-btn {
         background: rgba(0, 0, 0, 0.5);
         border: none;
         width: 40px;
@@ -63,6 +74,39 @@
         align-items: center;
         justify-content: center;
         cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .control-btn:hover {
+        background: rgba(0, 0, 0, 0.7);
+        transform: scale(1.1);
+      }
+
+      /* Capa para capturar clics/doble clic */
+      .click-shield {
+        background-color: transparent;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: calc(100% - 7px);
+        z-index: 10;
+        cursor: pointer;
+        pointer-events: auto;
+      }
+
+      @media (hover: none) {
+        .click-shield {
+          touch-action: manipulation;
+        }
+      }
+      /* Pantalla completa */
+      .video-banner:-webkit-full-screen,
+      .video-banner:-moz-full-screen,
+      .video-banner:fullscreen {
+        width: 100% !important;
+        height: 100% !important;
+        border-radius: 0 !important;
       }
     </style>
   </head>
@@ -72,29 +116,41 @@
         <iframe
           id="yt-video"
           src="https://www.youtube.com/embed/A91bNx7ADIU?enablejsapi=1&autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&disablekb=1&fs=0&showinfo=0&iv_load_policy=3&loop=1&playlist=A91bNx7ADIU"
-          frameborder="0"
           allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen
         ></iframe>
+        <!-- Shield para clics -->
+        <div id="clickShield" class="click-shield"></div>
+      </div>
 
-        <!-- Barra de progreso -->
-        <div class="progress-container" id="progressContainer">
-          <div class="progress-bar" id="progressBar"></div>
-        </div>
+      <!-- Botón fullscreen -->
 
-        <!-- Botón de mute -->
-        <button id="muteBtn" class="mute-btn">🔇</button>
+      <!-- Barra de progreso -->
+      <div class="progress-container" id="progressContainer">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <!-- Botones -->
+      <div class="buttons-container">
+        <button id="restartBtn" class="control-btn" title="Reiniciar video">
+          ↻
+        </button>
+        <button
+          id="muteBtn"
+          class="control-btn"
+          title="Silenciar/Activar sonido"
+        >
+          🔇
+        </button>
       </div>
     </div>
 
-    <!-- YouTube API -->
     <script>
       const tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       document.body.appendChild(tag);
 
-      let player;
-      let isMuted = true;
+      let player,
+        isMuted = true;
 
       function onYouTubeIframeAPIReady() {
         player = new YT.Player("yt-video", {
@@ -107,6 +163,13 @@
 
       function onPlayerReady() {
         setInterval(updateProgressBar, 200);
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+          player.mute();
+          isMuted = true;
+          document.getElementById("muteBtn").textContent = "🔇";
+          document.getElementById("muteBtn").style.opacity = "0.5";
+          document.getElementById("muteBtn").style.pointerEvents = "none";
+        }
       }
 
       function updateProgressBar() {
@@ -124,7 +187,7 @@
         }
       }
 
-      // Click para saltar a una parte del video
+      // Click en progreso
       const progressContainer = document.getElementById("progressContainer");
       progressContainer.addEventListener("click", function (e) {
         if (player && player.getDuration) {
@@ -136,7 +199,7 @@
         }
       });
 
-      // Arrastrar para buscar en el video
+      // Drag en progreso
       let isDragging = false;
       progressContainer.addEventListener(
         "mousedown",
@@ -153,8 +216,9 @@
         }
       });
 
-      // Botón de mute
+      // Botón mute
       document.getElementById("muteBtn").addEventListener("click", function () {
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) return;
         isMuted = !isMuted;
         if (isMuted) {
           player.mute();
@@ -164,6 +228,52 @@
           this.textContent = "🔊";
         }
       });
+
+      // Botón restart
+      document
+        .getElementById("restartBtn")
+        .addEventListener("click", function () {
+          if (player && player.seekTo) {
+            player.seekTo(0, true);
+            document.getElementById("progressBar").style.width = "0%";
+          }
+        });
+
+      // Pantalla completa
+      function toggleFullscreen() {
+        const banner = document.querySelector(".video-banner");
+        if (!document.fullscreenElement) {
+          banner.requestFullscreen?.() ||
+            banner.webkitRequestFullscreen?.() ||
+            banner.msRequestFullscreen?.();
+        } else {
+          document.exitFullscreen?.() ||
+            document.webkitExitFullscreen?.() ||
+            document.msExitFullscreen?.();
+        }
+      }
+
+      // Hover → mostrar botón
+      document
+        .querySelector(".video-container")
+        .addEventListener("mouseenter", () => {
+          document.getElementById("fullscreenBtn").style.display = "flex";
+        });
+      document
+        .querySelector(".video-container")
+        .addEventListener("mouseleave", () => {
+          document.getElementById("fullscreenBtn").style.display = "none";
+        });
+
+      // Doble clic → fullscreen
+      document
+        .getElementById("clickShield")
+        .addEventListener("dblclick", toggleFullscreen);
+
+      // Botón fullscreen
+      document
+        .getElementById("fullscreenBtn")
+        .addEventListener("click", toggleFullscreen);
     </script>
   </body>
 </html>

@@ -1,10 +1,10 @@
  // codigo de video
-      const tag = document.createElement("script");
+     const tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       document.body.appendChild(tag);
 
-      let player;
-      let isMuted = true;
+      let player,
+        isMuted = true;
 
       function onYouTubeIframeAPIReady() {
         player = new YT.Player("yt-video", {
@@ -17,6 +17,13 @@
 
       function onPlayerReady() {
         setInterval(updateProgressBar, 200);
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+          player.mute();
+          isMuted = true;
+          document.getElementById("muteBtn").textContent = "🔇";
+          document.getElementById("muteBtn").style.opacity = "0.5";
+          document.getElementById("muteBtn").style.pointerEvents = "none";
+        }
       }
 
       function updateProgressBar() {
@@ -34,7 +41,7 @@
         }
       }
 
-      // Click para saltar a una parte del video
+      // Click en progreso
       const progressContainer = document.getElementById("progressContainer");
       progressContainer.addEventListener("click", function (e) {
         if (player && player.getDuration) {
@@ -46,7 +53,7 @@
         }
       });
 
-      // Arrastrar para buscar en el video
+      // Drag en progreso
       let isDragging = false;
       progressContainer.addEventListener(
         "mousedown",
@@ -63,8 +70,9 @@
         }
       });
 
-      // Botón de mute
+      // Botón mute
       document.getElementById("muteBtn").addEventListener("click", function () {
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) return;
         isMuted = !isMuted;
         if (isMuted) {
           player.mute();
@@ -74,7 +82,55 @@
           this.textContent = "🔊";
         }
       });
-    
+
+      // Botón restart
+      document
+        .getElementById("restartBtn")
+        .addEventListener("click", function () {
+          if (player && player.seekTo) {
+            player.seekTo(0, true);
+            document.getElementById("progressBar").style.width = "0%";
+          }
+        });
+
+      // Pantalla completa
+      function toggleFullscreen() {
+        const banner = document.querySelector(".video-banner");
+        if (!document.fullscreenElement) {
+          banner.requestFullscreen?.() ||
+            banner.webkitRequestFullscreen?.() ||
+            banner.msRequestFullscreen?.();
+        } else {
+          document.exitFullscreen?.() ||
+            document.webkitExitFullscreen?.() ||
+            document.msExitFullscreen?.();
+        }
+      }
+
+      // Hover → mostrar botón
+      document
+        .querySelector(".video-container")
+        .addEventListener("mouseenter", () => {
+          document.getElementById("fullscreenBtn").style.display = "flex";
+        });
+      document
+        .querySelector(".video-container")
+        .addEventListener("mouseleave", () => {
+          document.getElementById("fullscreenBtn").style.display = "none";
+        });
+
+      // Doble clic → fullscreen
+      document
+        .getElementById("clickShield")
+        .addEventListener("dblclick", toggleFullscreen);
+
+      // Botón fullscreen
+      document
+        .getElementById("fullscreenBtn")
+        .addEventListener("click", toggleFullscreen);
+
+
+
 
       // Mostrar banner si no hay consentimiento
       if (!document.cookie.includes('cookieConsent=true')) {
