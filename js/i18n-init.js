@@ -61,26 +61,25 @@ document.getElementById('languageSwitcher').addEventListener('change', function(
 });
 
 
+
 const switcher = document.querySelector('.language-switcher');
 const selected = switcher.querySelector('.selected');
 const options = switcher.querySelector('.options');
 const optionItems = options.querySelectorAll('li');
 
-// Mostrar/ocultar opciones al hacer click en la parte seleccionada
+// Abrir/cerrar dropdown
 selected.addEventListener('click', () => {
   options.style.display = options.style.display === 'block' ? 'none' : 'block';
 });
 
-// Cambiar idioma y actualizar selector al elegir una opción
+// Elegir idioma
 optionItems.forEach(item => {
   item.addEventListener('click', () => {
     const newLang = item.getAttribute('data-value');
     const imgSrc = item.querySelector('img').src;
-    const text = item.querySelector('span').innerText;
 
-    // Actualiza la parte seleccionada
+    // Actualiza solo la imagen del selector
     selected.querySelector('img').src = imgSrc;
-    selected.querySelector('span').innerText = text;
 
     // Cierra el dropdown
     options.style.display = 'none';
@@ -88,15 +87,15 @@ optionItems.forEach(item => {
     // Cambia idioma con i18next
     i18next.changeLanguage(newLang, (err, t) => {
       if (!err) {
-        updateContent(); // tu función que actualiza textos
         setCookie('preferred_language', newLang);
+        updateContent(); // Actualiza los textos de la página
       }
     });
   });
 });
 
-// Cerrar dropdown si se hace click fuera
-document.addEventListener('click', (e) => {
+// Cierra dropdown al hacer click fuera
+document.addEventListener('click', e => {
   if (!switcher.contains(e.target)) {
     options.style.display = 'none';
   }
