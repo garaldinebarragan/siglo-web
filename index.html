@@ -77,7 +77,14 @@
   
       <a href="mailto:contacto@siglomx.com" data-i18n="header.support">Soporte</a>
   
-      <a href="https://wa.link/zwnfxf" class="buy-button" data-i18n="header.buy">Comprar</a>
+      
+        <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown(event)" data-i18n="header.buy">Comprar</button>
+        <div class="dropdown-content">
+        <a onclick="window.open('https://wa.link/zwnfxf', '_blank')" target="_blank">Whatsapp</a>
+        <a href="mailto:contacto@siglomx.com" target="_blank">Email</a>
+        </div></div>
+
          <div class="language-switcher">
         <div class="selected">
           <img src="https://flagcdn.com/w40/mx.png" alt="México">
