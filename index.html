@@ -52,34 +52,45 @@
   
         <!-- Documentos -->
       <div class="dropdown">
-        <button class="dropbtn" onclick="toggleDropdown(event)" data-i18n="header.about.title">Documentos</button>
-        <div class="dropdown-content">
-        <a onclick="redirectPDF('flyer')" data-i18n="header.about.history" target="_blank">Promotional</a>
-        <a onclick="redirectPDF('brochureV')" data-i18n="header.about.team" target="_blank">SIGLO Brochure</a>
-        <a onclick="redirectPDF('brochureH')" data-i18n="header.about.brochure" target="_blank">Brochure horizontal</a>
-        <a href="archivos/01. GUIA_RAPIDA_CLAVES_DE_EMERGENCIA.pdf" data-i18n="header.about.guide01" target="_blank">Guia de apertura</a>
-        <a href="archivos/02. GUIA_RAPIDA_CLAVES_RANDOMICAS.pdf" data-i18n="header.about.guide02" target="_blank">Guia de claves</a>
-        <a href="archivos/03. SIGLO_GUIA_RAPIDA_OPERADORES_Y_CERRADURAS.pdf" data-i18n="header.about.guide03" target="_blank">Guia de registro</a>
-        <a href="archivos/CAS_MANUAL_APERTURA_DE_CERRADURAS.pdf" data-i18n="header.about.Manual" target="_blank">Manual triptico</a>
-        </div>
-      </div>
+  <button class="dropbtn" onclick="toggleDropdown(event)" data-i18n="header.about.title">Documentos</button>
+  <div class="dropdown-content">
+    <a onclick="redirectPDF('flyer')" target="_blank">Promotional</a>
+    <!-- Brochures -->
+    <span class="dropdown-subtitle">Brochures</span>
+    
+    <a onclick="redirectPDF('brochureV')" target="_blank">Brochure</a>
+    <a onclick="redirectPDF('brochureH')" data-i18n="header.about.brochure" target="_blank">Brochure horizontal</a>
+
+    <!-- Guías -->
+    <span data-i18n="header.Guides" class="dropdown-subtitle">Guías</span>
+    <a href="archivos/01. GUIA_RAPIDA_CLAVES_DE_EMERGENCIA.pdf" data-i18n="header.about.guide01" target="_blank">Guía de apertura</a>
+    <a href="archivos/02. GUIA_RAPIDA_CLAVES_RANDOMICAS.pdf" data-i18n="header.about.guide02" target="_blank">Guía de claves</a>
+    <a href="archivos/03. SIGLO_GUIA_RAPIDA_OPERADORES_Y_CERRADURAS.pdf" data-i18n="header.about.guide03" target="_blank">Guía de registro</a>
+
+    <!-- Otros -->
+    <span data-i18n="header.Others" class="dropdown-subtitle">Otros</span>
+    <a href="archivos/CAS_MANUAL_APERTURA_DE_CERRADURAS.pdf" data-i18n="header.about.Manual" target="_blank">Manual tríptico</a>
+
+  </div>
+</div>
+
   
       <a href="mailto:contacto@siglomx.com" data-i18n="header.support">Soporte</a>
   
       <a href="https://wa.link/zwnfxf" class="buy-button" data-i18n="header.buy">Comprar</a>
          <div class="language-switcher">
-  <div class="selected">
-    <img src="https://flagcdn.com/w40/mx.png" alt="México">
-  </div>
-  <ul class="options">
-    <li data-value="es">
-      <img src="https://flagcdn.com/w40/mx.png" alt="México">
-    </li>
-    <li data-value="en">
-      <img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos">
-    </li>
-  </ul>
-</div>
+        <div class="selected">
+          <img src="https://flagcdn.com/w40/mx.png" alt="México">
+        </div>
+        <ul class="options">
+          <li data-value="es">
+            <img src="https://flagcdn.com/w40/mx.png" alt="México">
+          </li>
+          <li data-value="en">
+            <img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos">
+          </li>
+        </ul>
+      </div>
 
     </div>
   </header>
@@ -145,9 +156,6 @@
                         <button class="nav-btn prev">&#10094;</button>
                         <div class="carousel-track">
                           <!-- Modal 1 -->
-                                              
-                                                
-                                                <!-- Modal 1 - FULL -->
                           <div class="modal1">
                           <div class="modal-left">
                           <img src="img/concepto.webp" alt="Cerradura Full"/>
@@ -171,7 +179,7 @@
                           <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.full.note"></p>
 
                           <div class="buttons">
-                            <button class="buy-btn" data-i18n="modalities.full.buyBtn"></button>
+                            <button onclick="window.open('https://wa.link/zwnfxf', '_blank')" class="buy-btn" data-i18n="modalities.full.buyBtn"></button>
                           </div>
                           <p><span data-i18n="modalities.full.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
                           </div>
@@ -201,16 +209,11 @@
                           <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.compact.note"></p>
 
                           <div class="buttons">
-                            <button class="buy-btn" data-i18n="modalities.compact.buyBtn"></button>
+                            <button onclick="window.open('https://wa.link/zwnfxf', '_blank')" class="buy-btn" data-i18n="modalities.compact.buyBtn"></button>
                           </div>
                           <p><span data-i18n="modalities.compact.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
                           </div>
                           </div>
-
-
-
-
-
 
                         </div>
                         <button class="nav-btn next">&#10095;</button>
@@ -324,11 +327,9 @@
                 <section class="app-download" id="descarga-app">
                   <div class="app-download-inner">
                     <div class="text">
-                      <h2>Descarga nuestra aplicación</h2>
-                      <p>
-                        Accede a todas las funciones de forma rápida y segura desde tu
-                        dispositivo móvil.
-                      </p>
+                      <h2 data-i18n="downloadApp.title"></h2>
+                      <p data-i18n="downloadApp.description"></p>
+
 
                       <div class="store-badges">
                         <!-- App Store oficial -->

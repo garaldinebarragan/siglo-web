@@ -1,4 +1,35 @@
- // codigo de video
+
+
+      // <!-- Aqui esta las animaciones del carousel -->
+      const track = document.querySelector(".carousel-track");
+      const totalSlides = document.querySelectorAll(".modal1").length;
+      let index = 0;
+
+      function updateCarousel() {
+        track.style.transform = `translateX(-${index * 100}%)`;
+      }
+
+      // Avance automático cada 3 segundos
+      setInterval(() => {
+        index = (index + 1) % totalSlides;
+        updateCarousel();
+      }, 12000);
+
+      // Opcional: mantener los botones de navegación
+      const prevBtn = document.querySelector(".prev");
+      const nextBtn = document.querySelector(".next");
+
+      prevBtn.addEventListener("click", () => {
+        index = (index - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+      });
+
+      nextBtn.addEventListener("click", () => {
+        index = (index + 1) % totalSlides;
+        updateCarousel();
+      });
+
+// codigo de video
      const tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       document.body.appendChild(tag);
@@ -222,36 +253,3 @@
         }
       });
 
-
-
-      // <!-- Aqui esta las animaciones del carousel -->
-      const track = document.querySelector(".carousel-track");
-      const totalSlides = document.querySelectorAll(".modal1").length;
-      let index = 0;
-
-      function updateCarousel() {
-        track.style.transform = `translateX(-${index * 100}%)`;
-      }
-
-      // Avance automático cada 3 segundos
-      setInterval(() => {
-        index = (index + 1) % totalSlides;
-        updateCarousel();
-      }, 9000);
-
-      // Opcional: mantener los botones de navegación
-      const prevBtn = document.querySelector(".prev");
-      const nextBtn = document.querySelector(".next");
-
-      prevBtn.addEventListener("click", () => {
-        index = (index - 1 + totalSlides) % totalSlides;
-        updateCarousel();
-      });
-
-      nextBtn.addEventListener("click", () => {
-        index = (index + 1) % totalSlides;
-        updateCarousel();
-      });
-
-
-      

@@ -8,7 +8,7 @@
         "about": {
           "title": "About us",
           "history": "Promotional",
-          "team": "SIGLO Brochure",
+          "team": "Brochure",
           "brochure": "Horizontal brochure",
           "guide01": "Opening guide",
           "guide02": "Key's guide",
@@ -16,7 +16,9 @@
           "Manual": "Tri-fold manual"
         },
         "support": "Support",
-        "buy": "Buy"
+        "buy": "Buy",
+        "Guides": "Guides",
+        "Others": "Others"
       },
       "carousel": {
         "slide1": {
@@ -47,7 +49,7 @@
       "full": {
         "label": "FULL VERSION",
         "title": "Siglo Lock — Full Version",
-        "description": "The Full version is designed for those who seek maximum security and autonomy. It includes all the necessary components for a complete installation in homes, offices, or businesses.",
+        "description": "The Full version is designed for those who seek maximum security and autonomy. It includes all the necessary components for a complete installation.",
         "features": ["High security", "Reliable power supply"],
         "specs": ["Panel + Bolt", "Integrated Battery Box", "120v Power supply option"],
         "note": "Ideal for those who need a robust system, with constant power backup and maximum security reliability.",
@@ -136,6 +138,11 @@
               "text": "Our system uses one-time-use keys, ensuring that each opening and closing is unique. This enhances protection and makes unauthorized duplication or access more difficult."
             }
           },
+  
+  "downloadApp": {
+    "title": "Download our app",
+    "description": "Access all features quickly and securely from your mobile device."
+  },
   "footer": {
     "contact": {
       "title": "Contact",

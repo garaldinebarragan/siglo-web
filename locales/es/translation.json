@@ -10,7 +10,7 @@
       "about": {
           "title": "Documentos",
           "history": "Promotional",
-          "team": "SIGLO Brochure",
+          "team": "Brochure",
           "brochure": "Brochure horizontal",
           "guide01": "Guia de apertura",
           "guide02": "Guia de claves",
@@ -18,7 +18,9 @@
           "Manual": "Manual triptico"
       },
       "support": "Soporte",
-      "buy": "Comprar"
+      "buy": "Comprar",
+        "Guides": "Guías",
+        "Others": "Otros"
     },
     "carousel": {
       "slide1": {
@@ -49,7 +51,7 @@
       "full": {
         "label": "VERSIÓN FULL",
         "title": "Cerradura Siglo — versión Full",
-        "description": "La versión Full está pensada para quienes buscan máxima seguridad y autonomía. Incluye todos los componentes necesarios para una instalación completa en hogares, oficinas o negocios.",
+        "description": "La versión Full está pensada para quienes buscan máxima seguridad y autonomía. Incluye todos los componentes necesarios para una instalación completa.",
         "features": ["Alta seguridad", "Energía confiable"],
         "specs": ["Panel + Tranca", "Caja de Baterías integrada", "Opción de Fuente de poder 120v"],
         "note": "Ideal para quienes necesitan un sistema robusto, con respaldo de energía constante y máxima confiabilidad en seguridad.",
@@ -137,6 +139,10 @@
         "text": "Nuestro sistema utiliza claves de un solo uso, lo que garantiza que cada apertura y cierre sea único. Esto aumenta la protección y dificulta cualquier intento de duplicación o acceso no autorizado."
       }
     },
+    "downloadApp": {
+    "title": "Descarga nuestra aplicación",
+    "description": "Accede a todas las funciones de forma rápida y segura desde tu dispositivo móvil."
+  },
     "footer": {
       "contact": {
         "title": "Contacto",
