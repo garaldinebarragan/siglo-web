@@ -3,7 +3,8 @@
         "products": {
           "title": "Products",
           "full": "Full",
-          "compact": "Compact"
+          "compact": "Compact",
+          "retractil": "Retractable"
         },
         "about": {
           "title": "About us",
@@ -43,31 +44,30 @@
   "concept": {
     "title": "CONCEPT",
     "text": "The SIGLO electronic lock is a high-security locking device that incorporates a RANDOM code system in its unlocking process, designed to safeguard high-value equipment."
-  },
-    "modalities": {
-      "title": "MODALITIES",
-      "full": {
+  },"modalities": {
+    "title": "MODALITIES",
+    "full": {
         "label": "FULL VERSION",
-        "title": "Siglo Lock — Full Version",
-        "description": "The Full version is designed for those who seek maximum security and autonomy. It includes all the necessary components for a complete installation.",
-        "features": ["High security", "Reliable power supply"],
-        "specs": ["Panel + Bolt", "Integrated Battery Box", "120v Power supply option"],
-        "note": "Ideal for those who need a robust system, with constant power backup and maximum security reliability.",
-        "buyBtn": "Buy Full Version",
-        "contact": "More info: info@cerradurasiglo.com"
-      },
-      "compact": {
-        "label": "COMPACT VERSION",
-        "title": "Siglo Lock — Compact Version",
-        "description": "The Compact version is designed to offer flexibility and mobility. It is lightweight, easy to install, and adapts to multiple applications.",
-        "features": ["Minimalist design", "Easy installation"],
-        "specs": ["Mobile Panel", "Adaptable 'n' Bolts"],
-        "note": "An option that reduces costs in security devices and expands application possibilities in different environments.",
-        "buyBtn": "Buy Compact Version",
-        "contact": "More info:"
-      }
+        "title": "LOCK - FULL MODEL",
+        "description": "This version incorporates a fixed keypad on the door, providing immediate and reliable access without the need for additional equipment. Its operation is simple and robust, ideal for permanent installations such as access doors, ATMs, or any environment that requires secure control with a single panel.",
+        "specs": ["SIGLO Deadbolt", "Fixed SIGLO MX-24 Panel", "Optional 120v Power Supply"],
+        "buyBtn": "Buy Full Version"
     },
-    
+    "compact": {
+        "label": "COMPACT VERSION",
+        "title": "LOCK - COMPACT MODEL",
+        "description": "This model optimizes operation by allowing control of a larger number of deadbolts with the same panel, reducing costs, simplifying logistics, and increasing efficiency with each opening.",
+        "specs": ["Mobile Siglo MX-23 Panel", "Adaptable for 'n' number of Deadbolts"],
+        "buyBtn": "Buy Compact Version"
+    },
+    "retractil": {
+        "label": "RETRACTABLE VERSION",
+        "title": "LOCK - RETRACTABLE MODEL",
+        "description": "This model offers effortless opening, as its mechanism automatically retracts the latch, eliminating the need for external force. A practical, secure, and reliable solution for any installation. Its square latch easily adapts to different mechanisms, providing reliable security and maximum flexibility for any installation.",
+        "specs": ["Retractable Deadbolt with Mobile MX-23 Panel", "Fixed MX-24 Panel"],
+        "buyBtn": "Buy Retractable Version"
+    }
+},
         "advantages": {
           "title": "ADVANTAGES",
           "description": "The SIGLO lock was designed with the highest security standards in mind, both for valuables transport and for banking and commercial environments.",

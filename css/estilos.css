@@ -1031,8 +1031,8 @@ iframe {
   transform: translateY(-5px);
 }
 .app-download-inner {
+  margin-left: 70px;
   max-width: 1000px;
-  margin: auto;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   gap: 3rem;
@@ -1048,7 +1048,6 @@ iframe {
 }
 .store-badges {
   display: flex;
-
   flex-wrap: wrap;
 }
 .store-badges img {
@@ -1060,7 +1059,7 @@ iframe {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 .mockup img {
-  width: 100%;
+  width: 80%;
   border-radius: 5rem;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }
@@ -1075,6 +1074,7 @@ iframe {
   .app-download-inner {
     grid-template-columns: 1fr;
     text-align: center;
+    margin: auto;
   }
   .store-badges {
     justify-content: center;
@@ -1088,7 +1088,7 @@ iframe {
 /*personalizar carousel*/
 .carousel-container {
   margin: 0 auto;
-  width: 95%;
+  width: 100%;
   max-width: 100%;
   overflow: hidden;
   position: relative;
@@ -1115,8 +1115,8 @@ iframe {
   padding: 20px;
 }
 .modal-right {
-  margin: 50px;
-  width: 90%;
+  margin: 90px 70px;
+  width: 30%;
 }
 
 .modal-left {
@@ -1150,18 +1150,6 @@ p {
   font-weight: normal;
 }
 
-.features {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-.feature {
-  background: rgba(255, 255, 255, 0.1);
-  padding: 6px 10px;
-  border-radius: 6px;
-  font-size: 0.8rem;
-}
-
 .specs {
   font-size: 0.8rem;
   padding-left: 20px;
@@ -1179,6 +1167,7 @@ p {
   border-radius: 6px;
   cursor: pointer;
   font-weight: bold;
+  margin: 30px 0 0 0;
 }
 .buy-btn {
   background: linear-gradient(to right, #ff512f, #f09819);

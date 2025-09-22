@@ -10,14 +10,14 @@
     <link rel="stylesheet" href="css/estilos.css">
 
        <!-- Favicon estándar -->
-    <link rel="icon" type="image/x-icon" href="img/logo.png">
+    <link rel="icon" type="image/x-icon" href="img/logo.webp">
        <!-- Para navegadores modernos (PNG/SVG) -->
-    <link rel="icon" type="image/png" sizes="32x32" href="img/logo.png">
-    <link rel="icon" type="image/svg+xml" href="img/logo.png">
+    <link rel="icon" type="image/webp" sizes="32x32" href="img/logo.webp">
+    <link rel="icon" type="image/svg+xml" href="img/logo.webp">
        <!-- Para Apple (iOS/Safari) -->
-    <link rel="apple-touch-icon" sizes="180x180" href="img/logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/logo.webp">
        <!-- Para Windows -->
-    <meta name="msapplication-TileImage" content="ruta-de-tu-logo-144x144.png">
+    <meta name="msapplication-TileImage" content="img/logo.webp">
        
     <title>SIGLO</title>
 </head>
@@ -46,7 +46,8 @@
         <button class="dropbtn" onclick="toggleDropdown(event)" data-i18n="header.products.title">Productos</button>
         <div class="dropdown-content">
           <a href="#full" data-i18n="header.products.full"></a>
-          <a href="#compacta" data-i18n="header.products.compact"></a>
+          <a href="#full" data-i18n="header.products.compact"></a>
+		      <a href="#full" data-i18n="header.products.retractil"></a>
         </div>
       </div>
   
@@ -168,27 +169,20 @@
                           <img src="img/concepto.webp" alt="Cerradura Full"/>
                           </div>
                           <div class="modal-right">
-                          <span style="font-size:0.75rem; color:#f59e0b;" data-i18n="modalities.full.label"></span>
                           <h2 data-i18n="modalities.full.title"></h2>
                           <p data-i18n="modalities.full.description"></p>
 
-                          <div class="features">
-                            <div class="feature" data-i18n="modalities.full.features.0"></div>
-                            <div class="feature" data-i18n="modalities.full.features.1"></div>
-                          </div>
+                
+                        <ul class="specs">
+                          <li data-i18n="modalities.full.specs.0"></li>
+                          <li data-i18n="modalities.full.specs.1"></li>
+                          <li data-i18n="modalities.full.specs.2"></li>
+                        </ul>
 
-                          <ul class="specs">
-                            <li data-i18n="modalities.full.specs.0"></li>
-                            <li data-i18n="modalities.full.specs.1"></li>
-                            <li data-i18n="modalities.full.specs.2"></li>
-                          </ul>
-
-                          <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.full.note"></p>
-
+                     
                           <div class="buttons">
                             <button onclick="window.open('https://wa.link/zwnfxf', '_blank')" class="buy-btn" data-i18n="modalities.full.buyBtn"></button>
                           </div>
-                          <p><span data-i18n="modalities.full.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
                           </div>
                           </div>
 
@@ -199,26 +193,44 @@
                           <img src="img/image3.webp" alt="Cerradura Compacta"/>
                           </div>
                           <div class="modal-right">
-                          <span style="font-size:0.75rem; color:#f59e0b;" data-i18n="modalities.compact.label"></span>
                           <h2 data-i18n="modalities.compact.title"></h2>
                           <p data-i18n="modalities.compact.description"></p>
 
-                          <div class="features">
-                            <div class="feature" data-i18n="modalities.compact.features.0"></div>
-                            <div class="feature" data-i18n="modalities.compact.features.1"></div>
-                          </div>
+                      
 
                           <ul class="specs">
                             <li data-i18n="modalities.compact.specs.0"></li>
                             <li data-i18n="modalities.compact.specs.1"></li>
                           </ul>
 
-                          <p style="font-size:0.85rem; color:#ccc;" data-i18n="modalities.compact.note"></p>
+                          
+                          <div class="buttons">
+                            <button onclick="window.open('https://wa.link/zwnfxf', '_blank')" class="buy-btn" data-i18n="modalities.retractil.buyBtn"></button>
+                          </div>
+                          </div>
+                          </div>
 
+
+                          <!-- Modal 3 - COMPACT -->
+                                <div class="modal1">
+                          <div class="modal-left">
+                          <img src="img/retractil.webp" alt="Cerradura Retráctil"/>
+                          </div>
+                          <div class="modal-right">
+                          <h2 data-i18n="modalities.retractil.title"></h2>
+                          <p data-i18n="modalities.retractil.description"></p>
+
+                      
+
+                          <ul class="specs">
+                            <li data-i18n="modalities.retractil.specs.0"></li>
+                            <li data-i18n="modalities.retractil.specs.1"></li>
+                          </ul>
+
+                          
                           <div class="buttons">
                             <button onclick="window.open('https://wa.link/zwnfxf', '_blank')" class="buy-btn" data-i18n="modalities.compact.buyBtn"></button>
                           </div>
-                          <p><span data-i18n="modalities.compact.contact"></span><a href="mailto:contacto@siglomx.com">contacto@siglomx.com</a></p>
                           </div>
                           </div>
 
@@ -361,7 +373,7 @@
                           <img
                             src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png"
                             alt="Disponible en Google Play"
-                            height="70"
+                            height="70" style="padding: 0 7px;"
                           />
                         </a>
                       </div>

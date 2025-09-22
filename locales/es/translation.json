@@ -4,8 +4,7 @@
         "title": "Productos",
         "full": "Full",
         "compact": "Compacta",
-        "new": "Nuevos lanzamientos",
-        "offers": "Ofertas"
+        "retractil": "Retráctil"
       },
       "about": {
           "title": "Documentos",
@@ -48,26 +47,27 @@
     },
     "modalities": {
       "title": "MODALIDADES",
-      "full": {
+        "full": {
         "label": "VERSIÓN FULL",
-        "title": "Cerradura Siglo — versión Full",
-        "description": "La versión Full está pensada para quienes buscan máxima seguridad y autonomía. Incluye todos los componentes necesarios para una instalación completa.",
-        "features": ["Alta seguridad", "Energía confiable"],
-        "specs": ["Panel + Tranca", "Caja de Baterías integrada", "Opción de Fuente de poder 120v"],
-        "note": "Ideal para quienes necesitan un sistema robusto, con respaldo de energía constante y máxima confiabilidad en seguridad.",
-        "buyBtn": "Comprar versión Full",
-        "contact": "Más info: info@cerradurasiglo.com"
+        "title": "CERRADURA - MODELO FULL",
+        "description": "Esta versión incorpora un teclado fijo en la puerta, brindando un acceso inmediato y confiable sin necesidad de equipos adicionales. Su operación es sencilla y robusta, ideal para instalaciones permanentes como puertas de acceso, cajeros automáticos o cualquier entorno que requiera un control seguro con un solo panel.",
+        "specs": ["Tranca SIGLO", "Panel fijo SIGLO MX-24", "Opción de Fuente de poder 120v"],
+        "buyBtn": "Comprar versión Full"
       },
-      "compact": {
+        "compact": {
         "label": "VERSIÓN COMPACTA",
-        "title": "Cerradura Siglo — versión Compacta",
-        "description": "La versión Compacta está diseñada para ofrecer flexibilidad y movilidad. Es ligera, fácil de instalar y se adapta a múltiples aplicaciones.",
-        "features": ["Diseño minimalista", "Instalación sencilla"],
-        "specs": ["Panel Móvil", "“n” Trancas adaptables"],
-        "note": "Una opción que reduce costos en dispositivos de seguridad y amplía las posibilidades de aplicación en distintos entornos.",
-        "buyBtn": "Comprar versión Compacta",
-        "contact": "Más info:"
-      }
+        "title": "CERRADURA - MODELO COMPACTO",
+        "description": "Este modelo optimiza la operación al permitir controlar un mayor número de trancas con un mismo panel, reduciendo costos, simplificando la logística y aumentando la eficiencia en cada apertura.",
+        "specs": ["Panel móvil Siglo MX-23", "“n” Trancas adaptables"],
+        "buyBtn": "Comprar versión Compacta"
+              },
+        "retractil": {
+        "label": "VERSIÓN RETRACTIL",
+        "title": "CERRADURA - MODELO RETRACTIL",
+        "description": "Este modelo ofrece una apertura sin esfuerzo, ya que su mecanismo baja el pestillo de forma automática, eliminando la necesidad de aplicar fuerza externa. Una solución práctica, segura y confiable para cualquier instalación. Su pestillo cuadrado, se adapta fácilmente a distintos mecanismos, ofreciendo seguridad confiable y máxima flexibilidad en cualquier instalación.",
+        "specs": ["Tranca Retráctil Panel Móvil MX-23", "Panel Fijo MX-24"],
+        "buyBtn": "Comprar versión Retráctil"
+              }
     },
     "advantages": {
       "title": "VENTAJAS",
