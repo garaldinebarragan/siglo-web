@@ -196,12 +196,12 @@
             en: '../archivos/FLYERES_INGLES.pdf',
           },
           brochureV: {
-            es: '../archivos/brochure/SIGLO_PRES_V_ESP.pdf',
-            en: '../archivos/brochure/SIGLO_PRES_V_ING.pdf',
+            es: '../archivos/BROCHURE/SIGLO_PRES_V_ESP.pdf',
+            en: '../archivos/BROCHURE/SIGLO_PRES_V_ING.pdf',
           },
           brochureH: {
-            es: '../archivos/brochure/SIGLO_PRES_H_ESP.pdf',
-            en: '../archivos/brochure/SIGLO_PRES_H_ING.pdf',
+            es: '../archivos/BROCHURE/SIGLO_PRES_H_ESP.pdf',
+            en: '../archivos/BROCHURE/SIGLO_PRES_H_ING.pdf',
           },
         };
 
